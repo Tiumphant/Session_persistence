@@ -1,0 +1,5 @@
+/home/nisha/session_persistence/build/CMakeFiles/session_lib.dir
+/home/nisha/session_persistence/build/CMakeFiles/test_session.dir
+/home/nisha/session_persistence/build/CMakeFiles/test.dir
+/home/nisha/session_persistence/build/CMakeFiles/edit_cache.dir
+/home/nisha/session_persistence/build/CMakeFiles/rebuild_cache.dir
